@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "title": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html"
+    },
+    {
+      "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
+    },
+    {
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
+    },
+    {
+      "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
+    },
+    {
+      "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html"
+    },
+    {
+      "title": "Wie der geplante Spritpreisdeckel aussehen soll",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html"
+    },
+    {
+      "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
+    },
+    {
+      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+      "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
+    },
+    {
       "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
       "link": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html"
     },
@@ -15,10 +47,6 @@
     {
       "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
       "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html"
-    },
-    {
-      "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
     },
     {
       "title": "Beach-Boys-Mitgründer Mike Love ist tot",
@@ -51,34 +79,6 @@
     {
       "title": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
       "link": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html"
-    },
-    {
-      "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
-      "link": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html"
-    },
-    {
-      "title": "Warum die Preise wieder stärker steigen könnten",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html"
-    },
-    {
-      "title": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
-      "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html"
-    },
-    {
-      "title": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
-      "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
-    },
-    {
-      "title": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-      "link": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html"
-    },
-    {
-      "title": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-      "link": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html"
     }
   ]
 }
