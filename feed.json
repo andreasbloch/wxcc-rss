@@ -1,16 +1,36 @@
 {
   "items": [
     {
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html"
+    },
+    {
+      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+      "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
+    },
+    {
+      "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+    },
+    {
+      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
+    },
+    {
+      "title": "Schuster bleibt Präsident des Zentralrats der Juden",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
+    },
+    {
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
+    },
+    {
       "title": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
       "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html"
     },
     {
       "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
       "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
-    },
-    {
-      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
     },
     {
       "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
@@ -27,10 +47,6 @@
     {
       "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
       "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html"
-    },
-    {
-      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-      "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
     },
     {
       "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
@@ -63,22 +79,6 @@
     {
       "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU? ",
       "link": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html"
-    },
-    {
-      "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-      "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
-    },
-    {
-      "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
-      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html"
-    },
-    {
-      "title": "New York feiert 100. Thanksgiving-Parade nach",
-      "link": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html"
-    },
-    {
-      "title": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html"
     }
   ]
 }
