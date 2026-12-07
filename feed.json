@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
+    },
+    {
+      "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html"
+    },
+    {
+      "title": "Eisenkot meldet Regierungsbildung in Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+    },
+    {
+      "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+      "link": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html"
+    },
+    {
+      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+    },
+    {
+      "title": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html"
+    },
+    {
+      "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
+    },
+    {
       "title": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html"
     },
@@ -51,34 +79,6 @@
     {
       "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
       "link": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html"
-    },
-    {
-      "title": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
-      "link": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html"
-    },
-    {
-      "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html"
-    },
-    {
-      "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
-      "link": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html"
-    },
-    {
-      "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
-      "link": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html"
-    },
-    {
-      "title": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
-      "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html"
-    },
-    {
-      "title": "Wie China den Bau von Rechenzentren vorantreibt",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html"
-    },
-    {
-      "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html"
     }
   ]
 }
