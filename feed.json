@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "title": "Macron weiht trotz Kritik moderne Kirchenfenster in Notre-Dame ein",
+      "link": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html"
+    },
+    {
+      "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+    },
+    {
+      "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+      "link": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html"
+    },
+    {
+      "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html"
+    },
+    {
+      "title": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+      "link": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html"
+    },
+    {
+      "title": "Marktbericht: DAX gerät aus dem Tritt",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
+    },
+    {
+      "title": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html"
+    },
+    {
+      "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html"
+    },
+    {
+      "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+      "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html"
+    },
+    {
+      "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+    },
+    {
+      "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen lahm",
+      "link": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
+    },
+    {
+      "title": "Nvidia-Affäre zieht weitere Kreise",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-nvidia-bilanzierung-100.html"
+    },
+    {
+      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+    },
+    {
+      "title": "Tesla und SpaceX beenden Fusionsgespräche",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
+    },
+    {
+      "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html"
+    },
+    {
+      "title": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist ",
+      "link": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html"
+    },
+    {
+      "title": "Sachsen-Anhalt: Liveticker zur Ministerpräsidentenwahl",
+      "link": "https://www.tagesschau.de/inland/regional/sachsenanhalt/ministerpraesidentenwahl-sachsen-anhalt-liveblog-100.html"
+    },
+    {
       "title": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
       "link": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
     },
@@ -9,76 +77,8 @@
       "link": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html"
     },
     {
-      "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"
-    },
-    {
-      "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html"
-    },
-    {
       "title": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist ",
       "link": "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html"
-    },
-    {
-      "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
-      "link": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html"
-    },
-    {
-      "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
-      "link": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html"
-    },
-    {
-      "title": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html"
-    },
-    {
-      "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-      "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
-    },
-    {
-      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
-    },
-    {
-      "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
-      "link": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html"
-    },
-    {
-      "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
-      "link": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html"
-    },
-    {
-      "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html"
-    },
-    {
-      "title": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-      "link": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html"
-    },
-    {
-      "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html"
-    },
-    {
-      "title": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
-      "link": "https://www.tagesschau.de/ausland/amerika/pearl-harbor-gedenken-100.html"
-    },
-    {
-      "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
-      "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
-    },
-    {
-      "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
-      "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
-    },
-    {
-      "title": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-kandidatin-100.html"
-    },
-    {
-      "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html"
     }
   ]
 }
