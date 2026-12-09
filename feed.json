@@ -1,8 +1,28 @@
 {
   "items": [
     {
+      "title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html"
+    },
+    {
+      "title": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html"
+    },
+    {
+      "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html"
+    },
+    {
+      "title": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html"
+    },
+    {
       "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
       "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html"
+    },
+    {
+      "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html"
     },
     {
       "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
@@ -59,26 +79,6 @@
     {
       "title": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
       "link": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html"
-    },
-    {
-      "title": "KI-Boom treibt Chinas Handelsüberschuss",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html"
-    },
-    {
-      "title": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
-      "link": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
-    },
-    {
-      "title": "Steuerregelung bei Aktienverkäufen verfassungswidrig",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
-    },
-    {
-      "title": "Diebstahl von Grabkunst: Wenn Engel und Jesusfiguren verschwinden",
-      "link": "https://www.tagesschau.de/kultur/geklaute-skulpturen-friedhoefe-100.html"
-    },
-    {
-      "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
     }
   ]
 }
