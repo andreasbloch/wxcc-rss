@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "title": "G20 in Miami - Trumps etwas anderer Gipfel",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html"
+    },
+    {
+      "title": "Erdbeben in China - Mindestens 39 Tote im Nordwesten des Landes",
+      "link": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+    },
+    {
+      "title": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
+      "link": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html"
+    },
+    {
+      "title": "Ringen um SPD-Vorsitz - Arbeitnehmerflügel will Heil als Co-Parteichef",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html"
+    },
+    {
+      "title": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
+      "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html"
+    },
+    {
+      "title": "EU-Außenministertreffen planen neues Sanktionspaket",
+      "link": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html"
+    },
+    {
+      "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
+    },
+    {
+      "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
+    },
+    {
       "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
       "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
     },
@@ -15,10 +47,6 @@
     {
       "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
       "link": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html"
-    },
-    {
-      "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
     },
     {
       "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
@@ -51,34 +79,6 @@
     {
       "title": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
       "link": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html"
-    },
-    {
-      "title": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
-      "link": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html"
-    },
-    {
-      "title": "Putin soll laut Trump virtuell am G20-Gipfel in Florida teilnehmen",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
-    },
-    {
-      "title": "Venezuela: Warten auf die Öl-Dividende",
-      "link": "https://www.tagesschau.de/ausland/amerika/venezuela-lage-oelindustrie-wiederaufbau-demokratie-100.html"
-    },
-    {
-      "title": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html"
-    },
-    {
-      "title": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html"
-    },
-    {
-      "title": "Live-Krise der Popmusik: Wenn Konzerte zum Minusgeschäft werden",
-      "link": "https://www.tagesschau.de/kultur/konzerte-als-minusgeschaeft-100.html"
-    },
-    {
-      "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
-      "link": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
     }
   ]
 }
