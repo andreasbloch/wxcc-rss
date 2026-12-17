@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "title": "Ifo-Index: \"Erholung bleibt zum Jahresausgang verhalten\"",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html"
+    },
+    {
+      "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+    },
+    {
+      "title": "Marktbericht: DAX startet über 25.000 Punkten",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+    },
+    {
+      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+    },
+    {
+      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html"
+    },
+    {
+      "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html"
+    },
+    {
+      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html"
+    },
+    {
+      "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-bildung-100.html"
+    },
+    {
+      "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+    },
+    {
+      "title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html"
+    },
+    {
+      "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html"
+    },
+    {
+      "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+      "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html"
+    },
+    {
+      "title": "Missbrauch von Kassenleistungen: Teure Geschenke",
+      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html"
+    },
+    {
+      "title": "Hells Angels und Neonazis: Verfassungsschutz warnt vor Bedrohungspotenzial",
+      "link": "https://www.tagesschau.de/investigativ/monitor/organisierte-kriminalitaet-hells-angels-neonazis-100.html"
+    },
+    {
+      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+      "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html"
+    },
+    {
+      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+      "link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+    },
+    {
       "title": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
       "link": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html"
     },
@@ -15,70 +79,6 @@
     {
       "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
       "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
-    },
-    {
-      "title": "UN-Soldaten bei israelischem Beschuss getötet",
-      "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
-    },
-    {
-      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-    },
-    {
-      "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html"
-    },
-    {
-      "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-      "link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html"
-    },
-    {
-      "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html"
-    },
-    {
-      "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html"
-    },
-    {
-      "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html"
-    },
-    {
-      "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-      "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html"
-    },
-    {
-      "title": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
-    },
-    {
-      "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
-    },
-    {
-      "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html"
-    },
-    {
-      "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
-    },
-    {
-      "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
-      "link": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html"
-    },
-    {
-      "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"
-    },
-    {
-      "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html"
-    },
-    {
-      "title": "Neue SPD-Führung: Schwesig für Doppelspitze mit Heil",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html"
     }
   ]
 }
