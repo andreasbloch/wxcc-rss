@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    },
+    {
+      "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html"
+    },
+    {
+      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+    },
+    {
+      "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html"
+    },
+    {
       "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
       "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
     },
@@ -63,22 +79,6 @@
     {
       "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
       "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html"
-    },
-    {
-      "title": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html"
-    },
-    {
-      "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
-    },
-    {
-      "title": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
-      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html"
-    },
-    {
-      "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
     }
   ]
 }
