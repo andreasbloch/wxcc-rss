@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+    },
+    {
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+    },
+    {
+      "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+      "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html"
+    },
+    {
+      "title": "Neue Welle von Cyberangriffen in Australien",
+      "link": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
+    },
+    {
+      "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html"
+    },
+    {
+      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
+    },
+    {
       "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
       "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
     },
@@ -45,10 +69,6 @@
       "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html"
     },
     {
-      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
-    },
-    {
       "title": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
       "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html"
     },
@@ -59,26 +79,6 @@
     {
       "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
       "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
-    },
-    {
-      "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-      "link": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html"
-    },
-    {
-      "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html"
-    },
-    {
-      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html"
-    },
-    {
-      "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-      "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
-    },
-    {
-      "title": "Erschossener US-Krankenversicherungschef: Mehr als 35 Jahre Haft für Luigi Mangione",
-      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
     }
   ]
 }
