@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+      "link": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html"
+    },
+    {
+      "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+      "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+    },
+    {
+      "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
+    },
+    {
+      "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+      "link": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
+    },
+    {
+      "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html"
+    },
+    {
+      "title": "Brisante Wende im griechischen Abhörskandal",
+      "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html"
+    },
+    {
       "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
       "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
     },
@@ -55,30 +79,6 @@
     {
       "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
       "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
-    },
-    {
-      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
-    },
-    {
-      "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
-    },
-    {
-      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
-    },
-    {
-      "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
-    },
-    {
-      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html"
-    },
-    {
-      "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html"
     }
   ]
 }
