@@ -1,8 +1,52 @@
 {
   "items": [
     {
+      "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+      "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
+    },
+    {
+      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+    },
+    {
+      "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html"
+    },
+    {
+      "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
+    },
+    {
+      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
+    },
+    {
+      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
+    },
+    {
+      "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html"
+    },
+    {
+      "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html"
+    },
+    {
+      "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+      "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+    },
+    {
+      "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html"
+    },
+    {
       "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
       "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+    },
+    {
+      "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+      "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html"
     },
     {
       "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
@@ -35,50 +79,6 @@
     {
       "title": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
       "link": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html"
-    },
-    {
-      "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-      "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
-    },
-    {
-      "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
-      "link": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
-    },
-    {
-      "title": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
-      "link": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html"
-    },
-    {
-      "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
-    },
-    {
-      "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-      "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
-    },
-    {
-      "title": "Telekom plant riesiges KI-Rechenzentrum",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
-    },
-    {
-      "title": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html"
-    },
-    {
-      "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-      "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
-    },
-    {
-      "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
-    },
-    {
-      "title": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
-      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
-    },
-    {
-      "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html"
     }
   ]
 }
