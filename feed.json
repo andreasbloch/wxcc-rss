@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+    },
+    {
+      "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html"
+    },
+    {
       "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
       "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
     },
@@ -71,14 +79,6 @@
     {
       "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
       "link": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html"
-    },
-    {
-      "title": "\"Dunesday\" stellt neuen Kinorekord in den USA und Kanada auf",
-      "link": "https://www.tagesschau.de/kultur/usa-kanada-kino-rekord-dune-avengers-dunesday-barbenheimer-100.html"
-    },
-    {
-      "title": "Soundtrack für Generationen - Four-Seasons-Sänger Frankie Valli gestorben",
-      "link": "https://www.tagesschau.de/kultur/saenger-frank-valli-tot-four-seasons-100.html"
     }
   ]
 }
