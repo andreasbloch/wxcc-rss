@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html"
+    },
+    {
+      "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+      "link": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
+    },
+    {
+      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+    },
+    {
+      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+    },
+    {
       "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
       "link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
     },
@@ -63,22 +79,6 @@
     {
       "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
       "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
-    },
-    {
-      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
-    },
-    {
-      "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html"
-    },
-    {
-      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html"
-    },
-    {
-      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
     }
   ]
 }
