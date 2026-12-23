@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+      "link": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
+    },
+    {
+      "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
+    },
+    {
+      "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html"
+    },
+    {
+      "title": "Marktbericht: DAX klettert weiter",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+    },
+    {
+      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
+    },
+    {
+      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+    },
+    {
+      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
+    },
+    {
+      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html"
+    },
+    {
+      "title": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+      "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html"
+    },
+    {
+      "title": "60 Jahre \"Zwei glorreiche Halunken\": Ein Italowestern schreibt Filmgeschichte",
+      "link": "https://www.tagesschau.de/kultur/60-jahre-glorreiche-halunken-western-100.html"
+    },
+    {
+      "title": "Wenn Unternehmen für einen guten Zweck spenden",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html"
+    },
+    {
+      "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+      "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html"
+    },
+    {
       "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
       "link": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html"
     },
@@ -11,10 +59,6 @@
     {
       "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
       "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
-    },
-    {
-      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
     },
     {
       "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
@@ -35,50 +79,6 @@
     {
       "title": "Marktbericht: Weihnachtsrally am Aktienmarkt",
       "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
-    },
-    {
-      "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html"
-    },
-    {
-      "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html"
-    },
-    {
-      "title": "Kommentar: Merz sagt das Falsche zur falschen Zeit am falschen Ort",
-      "link": "https://www.tagesschau.de/kommentar/merz-bund-laender-gruppe-100.html"
-    },
-    {
-      "title": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-      "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html"
-    },
-    {
-      "title": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-      "link": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html"
-    },
-    {
-      "title": "US-Exportkontrollen sollen auch Europäer treffen",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html"
-    },
-    {
-      "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html"
-    },
-    {
-      "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-      "link": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html"
-    },
-    {
-      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-      "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
-    },
-    {
-      "title": "Aus für telefonische Krankschreibung - oder nicht?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html"
-    },
-    {
-      "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-      "link": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html"
     }
   ]
 }
