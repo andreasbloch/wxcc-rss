@@ -1,12 +1,56 @@
 {
   "items": [
     {
-      "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-      "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
+      "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
     },
     {
-      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+      "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+      "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html"
+    },
+    {
+      "title": "Italien: Das Krippenspiel in der Höhlenstadt",
+      "link": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html"
+    },
+    {
+      "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
+      "link": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html"
+    },
+    {
+      "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+    },
+    {
+      "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
+    },
+    {
+      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+      "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
+    },
+    {
+      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
+      "link": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
+    },
+    {
+      "title": "Warum Weihnachten kein Dickmacher sein muss",
+      "link": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html"
+    },
+    {
+      "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
+      "link": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
+    },
+    {
+      "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+    },
+    {
+      "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
       "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+    },
+    {
+      "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
     },
     {
       "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
@@ -35,50 +79,6 @@
     {
       "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
       "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html"
-    },
-    {
-      "title": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
-      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html"
-    },
-    {
-      "title": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-      "link": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html"
-    },
-    {
-      "title": "Finnische Luftwaffe schießt Flugobjekt ab",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
-    },
-    {
-      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
-    },
-    {
-      "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-      "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html"
-    },
-    {
-      "title": "Zum Tod von Clint Eastwood - So unverwüstlich wie kein anderer",
-      "link": "https://www.tagesschau.de/kultur/clint-eastwood-nachruf-100.html"
-    },
-    {
-      "title": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html"
-    },
-    {
-      "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html"
-    },
-    {
-      "title": "Wetter an Weihnachten wird windig und grau",
-      "link": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html"
-    },
-    {
-      "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html"
-    },
-    {
-      "title": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html"
     }
   ]
 }
