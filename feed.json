@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
+    },
+    {
+      "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+    },
+    {
+      "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
+    },
+    {
+      "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+    },
+    {
       "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
       "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
     },
@@ -63,22 +79,6 @@
     {
       "title": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
       "link": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html"
-    },
-    {
-      "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
-      "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
-    },
-    {
-      "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
-      "link": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
-    },
-    {
-      "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
-    },
-    {
-      "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
-      "link": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
     }
   ]
 }
