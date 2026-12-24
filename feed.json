@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+      "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+    },
+    {
+      "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+    },
+    {
+      "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+      "link": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
+    },
+    {
+      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
+    },
+    {
+      "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html"
+    },
+    {
       "title": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
       "link": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html"
     },
@@ -37,7 +57,7 @@
       "link": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html"
     },
     {
-      "title": "Marktbericht: Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+      "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
       "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html"
     },
     {
@@ -59,26 +79,6 @@
     {
       "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
       "link": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html"
-    },
-    {
-      "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
-    },
-    {
-      "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html"
-    },
-    {
-      "title": "Marktbericht: DAX klettert weiter",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
-    },
-    {
-      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html"
-    },
-    {
-      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
     }
   ]
 }
