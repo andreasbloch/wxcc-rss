@@ -1,8 +1,44 @@
 {
   "items": [
     {
+      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
+    },
+    {
+      "title": "Klimaresistenter Hopfen  - schmeckt das Bier bald anders?",
+      "link": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html"
+    },
+    {
+      "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+      "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+    },
+    {
+      "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
+      "link": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html"
+    },
+    {
       "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+    },
+    {
+      "title": "Hisbollah kündigt Protestpause über Weihnachten an",
+      "link": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html"
+    },
+    {
+      "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+      "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+    },
+    {
+      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+    },
+    {
+      "title": "Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html"
     },
     {
       "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
@@ -43,42 +79,6 @@
     {
       "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
       "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
-    },
-    {
-      "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
-    },
-    {
-      "title": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-      "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
-    },
-    {
-      "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
-    },
-    {
-      "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
-    },
-    {
-      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-      "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
-    },
-    {
-      "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
-    },
-    {
-      "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-      "link": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html"
-    },
-    {
-      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
-    },
-    {
-      "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html"
     }
   ]
 }
