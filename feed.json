@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+    },
+    {
+      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "link": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
+    },
+    {
+      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
+    },
+    {
       "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
       "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
     },
@@ -15,10 +27,6 @@
     {
       "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
-    },
-    {
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
     },
     {
       "title": "Klimaresistenter Hopfen  - schmeckt das Bier bald anders?",
@@ -71,14 +79,6 @@
     {
       "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
       "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html"
-    },
-    {
-      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-      "link": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html"
-    },
-    {
-      "title": "Warum Weihnachten kein Dickmacher sein muss",
-      "link": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html"
     }
   ]
 }
