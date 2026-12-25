@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+      "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+    },
+    {
+      "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
+    },
+    {
+      "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html"
+    },
+    {
       "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
     },
@@ -53,10 +65,6 @@
       "link": "https://www.tagesschau.de/ausland/ozeanien/australien-weihnachtsfeiern-strand-100.html"
     },
     {
-      "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html"
-    },
-    {
       "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
       "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html"
     },
@@ -71,14 +79,6 @@
     {
       "title": "Warum Weihnachten kein Dickmacher sein muss",
       "link": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html"
-    },
-    {
-      "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-      "link": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html"
-    },
-    {
-      "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
     }
   ]
 }
