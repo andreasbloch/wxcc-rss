@@ -1,12 +1,40 @@
 {
   "items": [
     {
+      "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
+    },
+    {
+      "title": "Selenskyj warnt vor neuen russischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    },
+    {
+      "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
+    },
+    {
+      "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+      "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html"
+    },
+    {
+      "title": "Islamistischer Gefährder in Berlin wieder frei",
+      "link": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html"
+    },
+    {
       "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html"
     },
     {
-      "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
+      "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+    },
+    {
+      "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
+    },
+    {
+      "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
     },
     {
       "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
@@ -51,34 +79,6 @@
     {
       "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
       "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
-    },
-    {
-      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
-    },
-    {
-      "title": "Kirchen rufen zu mehr Mitgefühl auf",
-      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html"
-    },
-    {
-      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
-    },
-    {
-      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
-    },
-    {
-      "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
-    },
-    {
-      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-      "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
-    },
-    {
-      "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
-      "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html"
     }
   ]
 }
