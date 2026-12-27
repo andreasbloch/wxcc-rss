@@ -1,8 +1,24 @@
 {
   "items": [
     {
+      "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
+      "title": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html"
+    },
+    {
       "title": "Erneut Proteste gegen Regierung in Israel",
       "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    },
+    {
+      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
+    },
+    {
+      "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
     },
     {
       "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
@@ -63,22 +79,6 @@
     {
       "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
       "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html"
-    },
-    {
-      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html"
-    },
-    {
-      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-      "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
-    },
-    {
-      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
-    },
-    {
-      "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
-      "link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html"
     }
   ]
 }
