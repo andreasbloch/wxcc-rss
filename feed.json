@@ -1,12 +1,32 @@
 {
   "items": [
     {
-      "title": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
+      "title": "Liveblog: ++ Sechstes Todesopfer geborgen ++",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
+    {
+      "title": "Liveblog zu US-Angriff: ++ Trump bestätigt Gespräche mit Havanna ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
+    },
+    {
+      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+      "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
     },
     {
       "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
       "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+    },
+    {
+      "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html"
+    },
+    {
+      "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+      "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html"
     },
     {
       "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
@@ -59,26 +79,6 @@
     {
       "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
       "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
-    },
-    {
-      "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
-    },
-    {
-      "title": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html"
-    },
-    {
-      "title": "Erfolge im All und beim Kampf gegen Krebs: Wissenschaftliche Highlights 2026",
-      "link": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html"
-    },
-    {
-      "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
-    },
-    {
-      "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html"
     }
   ]
 }
