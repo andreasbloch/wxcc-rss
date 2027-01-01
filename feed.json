@@ -1,8 +1,52 @@
 {
   "items": [
     {
+      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html"
+    },
+    {
+      "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+      "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html"
+    },
+    {
+      "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
+    },
+    {
+      "title": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html"
+    },
+    {
+      "title": "Mindestlohn auf 14,60 Euro gestiegen",
+      "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html"
+    },
+    {
       "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
       "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html"
+    },
+    {
+      "title": "tagesschau live: So finden Sie unsere Live-Nachrichten",
+      "link": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html"
+    },
+    {
+      "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html"
+    },
+    {
+      "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+    },
+    {
+      "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
+    },
+    {
+      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
+      "link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
+    },
+    {
+      "title": "Was die AfD im Westen vom Osten lernen will",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html"
     },
     {
       "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
@@ -14,19 +58,11 @@
     },
     {
       "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-      "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html"
+      "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
     },
     {
       "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
       "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html"
-    },
-    {
-      "title": "tagesschau live: So finden Sie unsere Live-Nachrichten",
-      "link": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html"
-    },
-    {
-      "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
     },
     {
       "title": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
@@ -43,42 +79,6 @@
     {
       "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
       "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
-    },
-    {
-      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
-    },
-    {
-      "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-      "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
-    },
-    {
-      "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
-    },
-    {
-      "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
-    },
-    {
-      "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html"
-    },
-    {
-      "title": "Diese positiven Trends brachte 2026",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html"
-    },
-    {
-      "title": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html"
-    },
-    {
-      "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
-    },
-    {
-      "title": "Klassische Musik mit neuen Beats - Experiment im Gewandhaus Leipzig",
-      "link": "https://www.tagesschau.de/kultur/techno-und-klassik-im-konzert-100.html"
     }
   ]
 }
