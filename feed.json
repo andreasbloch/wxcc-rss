@@ -1,12 +1,44 @@
 {
   "items": [
     {
+      "title": "Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html"
+    },
+    {
+      "title": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+      "link": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html"
+    },
+    {
+      "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html"
+    },
+    {
+      "title": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html"
+    },
+    {
       "title": "USA und Israel greifen Iran an",
       "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
     },
     {
-      "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html"
+      "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html"
+    },
+    {
+      "title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html"
+    },
+    {
+      "title": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
+      "link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html"
+    },
+    {
+      "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html"
+    },
+    {
+      "title": "Das ändert sich 2027 in der Klimapolitik",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html"
     },
     {
       "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
@@ -47,38 +79,6 @@
     {
       "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
       "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html"
-    },
-    {
-      "title": "tagesschau live: So finden Sie unsere Live-Nachrichten",
-      "link": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html"
-    },
-    {
-      "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html"
-    },
-    {
-      "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
-    },
-    {
-      "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
-    },
-    {
-      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
-      "link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html"
-    },
-    {
-      "title": "Was die AfD im Westen vom Osten lernen will",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html"
-    },
-    {
-      "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-      "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html"
-    },
-    {
-      "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
-      "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html"
     }
   ]
 }
