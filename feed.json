@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "title": "USA und Israel greifen Iran an",
+      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+    },
+    {
+      "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
+    },
+    {
       "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
       "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
     },
@@ -67,18 +79,6 @@
     {
       "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
       "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html"
-    },
-    {
-      "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-      "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html"
-    },
-    {
-      "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html"
-    },
-    {
-      "title": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html"
     }
   ]
 }
