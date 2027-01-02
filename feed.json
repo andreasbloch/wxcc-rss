@@ -1,8 +1,20 @@
 {
   "items": [
     {
+      "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    },
+    {
+      "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html"
+    },
+    {
       "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
       "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html"
+    },
+    {
+      "title": "Debatte über Böllerverbot auch zu Neujahr",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html"
     },
     {
       "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
@@ -67,18 +79,6 @@
     {
       "title": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
       "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html"
-    },
-    {
-      "title": "Instrument des Jahres 2027: Wie der Synthesizer die Musik revolutionierte",
-      "link": "https://www.tagesschau.de/kultur/synthesizer-instrument-des-jahres-100.html"
-    },
-    {
-      "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html"
-    },
-    {
-      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
     }
   ]
 }
